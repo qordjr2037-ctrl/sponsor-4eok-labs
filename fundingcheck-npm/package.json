@@ -1,0 +1,52 @@
+{
+  "name": "fundingcheck",
+  "version": "0.1.0",
+  "description": "Validate a GitHub FUNDING.yml and print the sponsor URLs the Sponsor button will show. Zero dependencies, works as a CI step.",
+  "main": "index.js",
+  "bin": {
+    "fundingcheck": "bin/fundingcheck.js"
+  },
+  "files": [
+    "index.js",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "funding",
+    "FUNDING.yml",
+    "github-sponsors",
+    "sponsor-button",
+    "lint",
+    "validator",
+    "open-source",
+    "ci",
+    "github"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qordjr2037-ctrl/sponsor-4eok-labs.git",
+    "directory": "fundingcheck-npm"
+  },
+  "homepage": "https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/",
+  "bugs": {
+    "url": "https://github.com/qordjr2037-ctrl/sponsor-4eok-labs/issues"
+  },
+  "funding": [
+    {
+      "type": "individual",
+      "url": "https://buy.polar.sh/polar_cl_sHPIAUF5R5MIqMypZmJwQc00aKZdHk4aOCTpa02HbWm"
+    },
+    {
+      "type": "individual",
+      "url": "https://buy.polar.sh/polar_cl_8TdlecxqVBSYt0Y8XQAPVZ4oyYoDKxMzmCHLc2wepeS"
+    }
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
