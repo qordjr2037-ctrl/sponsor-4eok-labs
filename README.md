@@ -7,6 +7,7 @@ Check a GitHub `.github/FUNDING.yml` the way the **Sponsor** button reads it, an
 | Online (paste and check, or generate from usernames) | https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/ |
 | npm CLI | `npx fundingcheck` · https://www.npmjs.com/package/fundingcheck |
 | Go CLI | `go install github.com/qordjr2037-ctrl/sponsor-4eok-labs/fundingcheck/cmd/fundingcheck@latest` · [fundingcheck/](fundingcheck/) |
+| Cheat sheet (all 13 keys, limits, silent mistakes) | https://gist.github.com/qordjr2037-ctrl/98193fb403a7df1371bdf1dd4eb3007c |
 | CI (GitHub Actions) | `go run github.com/qordjr2037-ctrl/sponsor-4eok-labs/fundingcheck/cmd/fundingcheck@latest` (exit 1 on problems) |
 
 ## Other free tools by 4eok Labs
