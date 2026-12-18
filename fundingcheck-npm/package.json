@@ -1,6 +1,6 @@
 {
   "name": "fundingcheck",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate a GitHub FUNDING.yml and print the sponsor URLs the Sponsor button will show. Zero dependencies, works as a CI step.",
   "main": "index.js",
   "bin": {

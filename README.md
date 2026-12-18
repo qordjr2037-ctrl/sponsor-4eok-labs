@@ -10,6 +10,26 @@ Check a GitHub `.github/FUNDING.yml` the way the **Sponsor** button reads it, an
 | Cheat sheet (all 13 keys, limits, silent mistakes) | https://gist.github.com/qordjr2037-ctrl/98193fb403a7df1371bdf1dd4eb3007c |
 | CI (GitHub Actions) | `go run github.com/qordjr2037-ctrl/sponsor-4eok-labs/fundingcheck/cmd/fundingcheck@latest` (exit 1 on problems) |
 
+## Reference page for each key
+
+Accepted format, copy-paste examples and the mistakes that make GitHub hide the link, one page per key:
+
+- [`github`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/github/)
+- [`patreon`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/patreon/)
+- [`open_collective`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/open_collective/)
+- [`ko_fi`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/ko_fi/)
+- [`tidelift`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/tidelift/)
+- [`community_bridge`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/community_bridge/)
+- [`liberapay`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/liberapay/)
+- [`issuehunt`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/issuehunt/)
+- [`lfx_crowdfunding`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/lfx_crowdfunding/)
+- [`polar`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/polar/)
+- [`buy_me_a_coffee`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/buy_me_a_coffee/)
+- [`thanks_dev`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/thanks_dev/)
+- [`custom`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/custom/)
+
+Or paste your file into the online checker: https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/
+
 ## Other free tools by 4eok Labs
 
 List with links: https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/

@@ -49,22 +49,29 @@ console.log(res.ok, res.links, res.problems);
 
 Also flagged: duplicate keys, tab indentation, list items without a key, and a file with no usable links (GitHub then shows no button). Source of the rules: GitHub Docs, "Displaying a sponsor button in your repository".
 
-## Library
+## Reference page for each key
 
-```go
-res := fundingcheck.Check(string(data))
-for _, l := range res.Links { fmt.Println(l.Key, l.URL) }
-if !res.OK() { /* res.Problems */ }
-```
+Accepted format, copy-paste examples and the mistakes that make GitHub hide the link, one page per key:
 
-## Sponsor
+- [`github`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/github/)
+- [`patreon`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/patreon/)
+- [`open_collective`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/open_collective/)
+- [`ko_fi`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/ko_fi/)
+- [`tidelift`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/tidelift/)
+- [`community_bridge`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/community_bridge/)
+- [`liberapay`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/liberapay/)
+- [`issuehunt`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/issuehunt/)
+- [`lfx_crowdfunding`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/lfx_crowdfunding/)
+- [`polar`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/polar/)
+- [`buy_me_a_coffee`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/buy_me_a_coffee/)
+- [`thanks_dev`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/thanks_dev/)
+- [`custom`](https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/custom/)
 
-This tool is free and MIT-licensed. If it saved you a broken Sponsor button, you can support it and the other free 4eok Labs tools: https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/
+Or paste your file into the online checker: https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/
 
-- One-time, any amount: https://buy.polar.sh/polar_cl_sHPIAUF5R5MIqMypZmJwQc00aKZdHk4aOCTpa02HbWm
-- Monthly, USD 3: https://buy.polar.sh/polar_cl_8TdlecxqVBSYt0Y8XQAPVZ4oyYoDKxMzmCHLc2wepeS
+## Go version
 
-A Go version of the same checker: [pkg.go.dev/github.com/qordjr2037-ctrl/sponsor-4eok-labs/fundingcheck](https://pkg.go.dev/github.com/qordjr2037-ctrl/sponsor-4eok-labs/fundingcheck).
+The same checker as a Go module: [pkg.go.dev/github.com/qordjr2037-ctrl/sponsor-4eok-labs/fundingcheck](https://pkg.go.dev/github.com/qordjr2037-ctrl/sponsor-4eok-labs/fundingcheck).
 
 ## Sponsor
 
