@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FUNDING.yml github: format, examples and common errors | 4eok Labs</title>
+<meta name="description" content="How to write the github key (GitHub Sponsors) in GitHub .github/FUNDING.yml: the value GitHub expects, working examples, the mistakes that hide the Sponsor button link, and a free checker.">
+<link rel="canonical" href="https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/github/">
+<style>body{font-family:system-ui,sans-serif;max-width:820px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#222}textarea{width:100%;min-height:11rem;font:14px ui-monospace,monospace;padding:.5rem;box-sizing:border-box}input{font:14px system-ui;padding:.3rem;width:16rem}label{display:inline-block;width:12rem}button{padding:.5rem 1rem;border-radius:6px;border:1px solid #246;background:#246;color:#fff;font-weight:600;cursor:pointer}.err{color:#b00}.warn{color:#a60}.ok{color:#070;font-weight:600}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:.3rem .5rem;text-align:left;font-size:14px}a.btn{display:inline-block;padding:.5rem 1rem;margin:.3rem .4rem .3rem 0;border-radius:8px;background:#0b5;color:#fff;text-decoration:none;font-weight:600}a.btn.m{background:#246}small{color:#666}</style>
+</head><body>
+<p><small><a href="../">FUNDING.yml checker</a> / github</small></p>
+<h1>FUNDING.yml <code>github</code> key</h1>
+<p><code>github</code> adds a GitHub Sponsors link to the Sponsor button of a GitHub repository. GitHub reads it from <code>.github/FUNDING.yml</code>. It takes up to 4 values: a GitHub user or organization login that has a GitHub Sponsors profile.</p>
+<h2>Correct examples</h2>
+<pre>github: octocat
+github: [octocat, surftocat]</pre>
+<p>The Sponsor button turns each value into <code>https://github.com/sponsors/USERNAME</code>.</p>
+<h2>Common mistakes</h2>
+<table><tr><th>Line</th><th>Why GitHub rejects or drops it</th></tr>
+<tr><td><code>github: https://github.com/sponsors/octocat</code></td><td>a URL where a login belongs; write only octocat</td></tr>
+<tr><td><code>github: [a, b, c, d, e]</code></td><td>five logins; GitHub reads at most 4</td></tr>
+<tr><td><code>github: octo cat</code></td><td>a space inside a login; GitHub logins have no spaces</td></tr>
+<tr><td><code>github: -octocat</code></td><td>a login cannot start with a hyphen</td></tr>
+</table>
+<p>This is the only key that takes up to four accounts besides custom. Each login must already have a public GitHub Sponsors profile, or the link it produces leads to a page with nothing to pay.</p>
+<h2>Check your file</h2>
+<p>Paste the whole file into the <a href="../">FUNDING.yml checker and generator</a>. It runs in your browser and lists every line the Sponsor button would drop. The same rules ship as <a href="https://www.npmjs.com/package/fundingcheck">fundingcheck on npm</a> (<code>npx fundingcheck</code>) and as a <a href="https://pkg.go.dev/github.com/qordjr2037-ctrl/sponsor-4eok-labs/fundingcheck">Go package</a> for CI.</p>
+<h2>Other keys</h2>
+<p><a href="../patreon/">patreon</a> · <a href="../open_collective/">open_collective</a> · <a href="../ko_fi/">ko_fi</a> · <a href="../tidelift/">tidelift</a> · <a href="../community_bridge/">community_bridge</a> · <a href="../liberapay/">liberapay</a> · <a href="../issuehunt/">issuehunt</a> · <a href="../lfx_crowdfunding/">lfx_crowdfunding</a> · <a href="../polar/">polar</a> · <a href="../buy_me_a_coffee/">buy_me_a_coffee</a> · <a href="../thanks_dev/">thanks_dev</a> · <a href="../custom/">custom</a></p>
+<h2>Support this tool</h2>
+<p>The checker, the npm package and the Go module are free. If they saved you a broken Sponsor button:</p>
+<p><a class="btn" href="https://buy.polar.sh/polar_cl_sHPIAUF5R5MIqMypZmJwQc00aKZdHk4aOCTpa02HbWm">One-time sponsor (from USD 1)</a><a class="btn m" href="https://buy.polar.sh/polar_cl_8TdlecxqVBSYt0Y8XQAPVZ4oyYoDKxMzmCHLc2wepeS">Monthly sponsor (USD 3/month)</a></p>
+<p><small>Payments go through <a href="https://polar.sh/">Polar</a>. Source: <a href="https://github.com/qordjr2037-ctrl/sponsor-4eok-labs">GitHub</a>.</small></p>
+<script>(function(){var t=Date.now(),a=0,n=0;function s(e){try{navigator.sendBeacon("https://4eok.185.8.106.224.sslip.io/api/b",JSON.stringify({p:"/h/S105?gh=sponsor-4eok-labs/funding-yml/github",e:e,d:Date.now()-t,a:a,r:document.referrer.slice(0,200)}))}catch(x){}}function c(){a++;if(a==1)setTimeout(function(){s("act")},1500)}["pointerdown","keydown","scroll","touchstart"].forEach(function(e){addEventListener(e,c,{passive:true})});document.querySelectorAll("a.btn").forEach(function(b,i){b.addEventListener("click",function(){a++;s(i?"click-month":"click-once")})});s("load");function h(){if(!n){n=1;s("hide")}}addEventListener("pagehide",h)})();</script>
+</body></html>
