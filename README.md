@@ -1,12 +1,21 @@
-# Sponsor 4eok Labs free tools
+# FUNDING.yml validator, checker and generator
 
-Optional sponsorship page for the free open-source tools by 4eok Labs. Page: https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/
+Check a GitHub `.github/FUNDING.yml` the way the **Sponsor** button reads it, and see the exact sponsor URLs it will show. GitHub drops entries it cannot read without any error: a full URL where a username belongs (`ko_fi: https://ko-fi.com/me`), a fifth `github` username, an unknown key such as `paypal:`, tab indentation, or an unquoted custom URL inside a `[...]` list.
 
-## Tools in this repository
+| Where | How |
+|---|---|
+| Online (paste and check, or generate from usernames) | https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/funding-yml/ |
+| npm CLI | `npx fundingcheck` · https://www.npmjs.com/package/fundingcheck |
+| Go CLI | `go install github.com/qordjr2037-ctrl/sponsor-4eok-labs/fundingcheck/cmd/fundingcheck@latest` · [fundingcheck/](fundingcheck/) |
+| CI (GitHub Actions) | `go run github.com/qordjr2037-ctrl/sponsor-4eok-labs/fundingcheck/cmd/fundingcheck@latest` (exit 1 on problems) |
 
-- [fundingcheck](fundingcheck/): validate a GitHub FUNDING.yml and list the sponsor URLs the Sponsor button will show. `go install github.com/qordjr2037-ctrl/sponsor-4eok-labs/fundingcheck/cmd/fundingcheck@latest`
+## Other free tools by 4eok Labs
+
+List with links: https://qordjr2037-ctrl.github.io/sponsor-4eok-labs/
 
 ## Sponsor
+
+These tools are free. If one saved you time, optional sponsorship keeps them maintained:
 
 - One-time (pay what you want): https://buy.polar.sh/polar_cl_sHPIAUF5R5MIqMypZmJwQc00aKZdHk4aOCTpa02HbWm
 - Monthly (USD 3): https://buy.polar.sh/polar_cl_8TdlecxqVBSYt0Y8XQAPVZ4oyYoDKxMzmCHLc2wepeS
